@@ -1,0 +1,8 @@
+<resources>
+
+
+    <string name="app_name">DJ Mixer</string>
+    <string name="toast_message">Toast message</string>
+    
+    <string name="privacy_link">file:///android_asset/privacy.html</string>
+</resources>

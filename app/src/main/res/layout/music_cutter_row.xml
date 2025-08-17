@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainLay"
+    android:layout_width="match_parent"
+    android:layout_height="180px"
+    android:layout_marginLeft="10dp"
+    android:layout_marginRight="10dp"
+    android:layout_centerHorizontal="true"
+    android:layout_gravity="center_horizontal"
+    android:layout_marginTop="@dimen/_5sdp"
+    android:gravity="center_vertical">
+
+    <ImageView
+        android:id="@+id/musicImg"
+        android:layout_width="116px"
+        android:layout_height="116px"
+        android:layout_centerVertical="true"
+        android:src="@drawable/music_blue" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_toLeftOf="@+id/duration"
+        android:layout_toRightOf="@+id/musicImg"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:ellipsize="marquee"
+            android:fontFamily="@font/nexademo_light"
+            android:singleLine="true"
+            android:text="hahah"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_13sdp" />
+
+        <TextView
+            android:id="@+id/album"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/name"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_3sdp"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:ellipsize="marquee"
+            android:fontFamily="@font/nexademo_light"
+            android:singleLine="true"
+            android:text="hahah"
+            android:textColor="@color/notSelect"
+            android:textSize="@dimen/_10sdp" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/duration"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_alignParentEnd="true"
+        android:fontFamily="@font/nexademo_light"
+        android:gravity="center"
+        android:text="0000"
+        android:textColor="@color/notSelect"
+        android:textSize="@dimen/_10sdp" />
+
+    <ImageView
+        android:id="@+id/divider"
+        android:layout_width="match_parent"
+        android:layout_height="2px"
+        android:layout_alignParentBottom="true"
+        android:src="@drawable/cutter_divider" />
+</RelativeLayout>

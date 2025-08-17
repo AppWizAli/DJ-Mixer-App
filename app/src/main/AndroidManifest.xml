@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" >
+
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data android:scheme="https" />
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService" />
+        </intent>
+    </queries>
+
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+    <uses-permission android:name="android.permission.Ad_ID" />
+
+    <application
+        android:name="com.funchal.djmashup.MyApplication"
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:requestLegacyExternalStorage="true"
+        android:supportsRtl="true"
+        android:theme="@style/Theme_DJMixer"
+        android:usesCleartextTraffic="true">
+
+        <meta-data
+            android:name="com.google.android.gms.ads.AD_MANAGER_APP"
+            android:value="true" />
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-7658148157715085~1640116704" />
+
+        <activity
+            android:name="com.funchal.djmashup.Activity.SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.funchal.djmashup.Activity.Splash_Screen"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name="com.funchal.djmashup.Activity.ExitScreen"
+            android:exported="true" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.Single_Catagory"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.SelectMusic"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.Beat_Music"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.Music_Cutter"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.MusicCutter_List"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.Ringtone"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.RingtoneTune"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.Creation_List"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.MY_Creation"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.Drum_Pad"
+            android:exported="true"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.DJ_Mixer"
+            android:exported="true"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.Start_Screen"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.funchal.djmashup.Activity.PrivacyPolicyActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name="com.funchal.djmashup.Activity.MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+
+
+        <service android:name="com.funchal.djmashup.Service.VolumeBoosterService" />
+
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+
+
+    </application>
+
+</manifest>

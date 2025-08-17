@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/drum_bg"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/appbar"
+        android:layout_width="match_parent"
+        android:layout_height="150px"
+        android:background="@drawable/mixer_top">
+
+        <RelativeLayout
+            android:id="@+id/backLay"
+            android:layout_width="@dimen/_40sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/_5sdp">
+
+            <ImageView
+                android:id="@+id/back"
+                android:layout_width="90px"
+                android:layout_height="90px"
+                android:layout_centerInParent="true"
+                android:src="@drawable/back_selector" />
+        </RelativeLayout>
+
+        <ImageView
+            android:id="@+id/record"
+            android:layout_width="90px"
+            android:layout_height="90px"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="@dimen/_15sdp"
+            android:src="@drawable/recorder" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/btmlay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/_20sdp">
+
+        <ImageView
+            android:id="@+id/drum1"
+            android:layout_width="402px"
+            android:layout_height="402px"
+            android:layout_marginRight="@dimen/_15sdp"
+            android:adjustViewBounds="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/drum" />
+
+        <ImageView
+            android:id="@+id/drum2"
+            android:layout_width="402px"
+            android:layout_height="402px"
+            android:adjustViewBounds="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/drum" />
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@+id/secondLay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/btmlay"
+        android:layout_marginLeft="150px"
+        android:layout_marginBottom="-150px"
+        android:layout_toRightOf="@+id/sixLay"
+        android:gravity="bottom">
+
+        <ImageView
+            android:id="@+id/drum4"
+            android:layout_width="230px"
+            android:layout_height="230px"
+            android:layout_marginLeft="-80px"
+            android:layout_marginTop="50px"
+            android:layout_toRightOf="@+id/drum3"
+            android:src="@drawable/drum" />
+
+        <ImageView
+            android:id="@+id/drum3"
+            android:layout_width="280px"
+            android:layout_height="280px"
+            android:src="@drawable/drum" />
+    </RelativeLayout>
+
+    <ImageView
+        android:id="@+id/drum11"
+        android:layout_width="250px"
+        android:layout_height="250px"
+        android:layout_above="@+id/drum12"
+        android:layout_marginBottom="-50px"
+        android:layout_toRightOf="@+id/btmlay"
+        android:src="@drawable/drum1" />
+
+    <ImageView
+        android:id="@+id/drum5"
+        android:layout_width="350px"
+        android:layout_height="350px"
+        android:layout_above="@+id/btmlay"
+        android:layout_marginBottom="-90px"
+        android:layout_toRightOf="@+id/secondLay"
+        android:src="@drawable/drum" />
+
+    <RelativeLayout
+        android:id="@+id/sixLay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/appbar"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="-130px"
+        android:layout_toLeftOf="@+id/btmlay"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/drum6"
+            android:layout_width="330px"
+            android:layout_height="330px"
+            android:layout_below="@+id/drum7"
+            android:layout_centerHorizontal="true"
+            android:src="@drawable/drum1" />
+
+        <ImageView
+            android:id="@+id/drum7"
+            android:layout_width="394px"
+            android:layout_height="394px"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="80px"
+            android:layout_marginBottom="-140px"
+            android:src="@drawable/drum1" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/eightLay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/secondLay"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="-150px">
+
+        <ImageView
+            android:id="@+id/drum8"
+            android:layout_width="300px"
+            android:layout_height="300px"
+            android:src="@drawable/drum1" />
+
+        <ImageView
+            android:id="@+id/drum9"
+            android:layout_width="300px"
+            android:layout_height="300px"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:src="@drawable/drum1" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/drum10"
+        android:layout_width="380px"
+        android:layout_height="380px"
+        android:layout_above="@+id/btmlay"
+        android:layout_marginLeft="-80px"
+        android:layout_marginBottom="-70px"
+        android:layout_toRightOf="@+id/drum5"
+        android:src="@drawable/drum1" />
+
+    <ImageView
+        android:id="@+id/drum12"
+        android:layout_width="200px"
+        android:layout_height="200px"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/_15sdp"
+        android:layout_toRightOf="@+id/btmlay"
+        android:src="@drawable/drum1" />
+</RelativeLayout>

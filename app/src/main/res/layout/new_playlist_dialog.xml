@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/mainlay"
+        android:layout_width="743px"
+        android:layout_height="502px"
+        android:layout_centerInParent="true"
+        android:background="@drawable/new_playlist_bg">
+
+        <TextView
+            android:id="@+id/text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:text="Creat New Playlist"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_15sdp" />
+
+        <EditText
+            android:id="@+id/name"
+            android:layout_width="657px"
+            android:layout_height="117px"
+            android:layout_below="@+id/text"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:background="@drawable/play_list_box"
+            android:hint="Playlist Name"
+            android:paddingLeft="@dimen/_10sdp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/cancle"
+                android:layout_width="282px"
+                android:layout_height="116px"
+                android:src="@drawable/cancle_selector" />
+
+            <ImageView
+                android:id="@+id/create"
+                android:layout_width="282px"
+                android:layout_height="116px"
+                android:layout_marginLeft="@dimen/_20sdp"
+                android:src="@drawable/create_selector" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

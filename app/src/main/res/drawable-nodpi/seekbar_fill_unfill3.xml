@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center_vertical" android:id="@android:id/background" android:height="@dimen/_7sdp">
+        <shape>
+            <solid android:color="#303131"/>
+            <corners android:radius="@dimen/_15sdp"/>
+        </shape>
+    </item>
+    <item android:gravity="center" android:id="@android:id/progress" android:height="@dimen/_7sdp">
+        <clip>
+            <shape>
+                <gradient android:startColor="#13cbfc" android:endColor="#1185fe" android:angle="0"/>
+                <corners android:radius="@dimen/_15sdp"/>
+            </shape>
+        </clip>
+    </item>
+</layer-list>

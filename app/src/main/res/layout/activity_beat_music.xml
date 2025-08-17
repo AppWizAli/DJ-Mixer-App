@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg">
+
+    <RelativeLayout
+        android:id="@+id/appbar"
+        android:layout_width="match_parent"
+        android:layout_height="150px"
+        android:background="@drawable/header">
+
+        <RelativeLayout
+            android:id="@+id/backLay"
+            android:layout_width="@dimen/_30sdp"
+            android:layout_height="@dimen/_30sdp"
+            android:layout_centerVertical="true">
+
+            <ImageView
+                android:id="@+id/back"
+                android:layout_width="24px"
+                android:layout_height="42px"
+                android:layout_centerInParent="true"
+                android:src="@drawable/back" />
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:fontFamily="@font/nexademo_light"
+            android:text="Beat Music"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_15sdp" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/bt"
+        android:layout_below="@+id/appbar"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/track1"
+                android:layout_width="230px"
+                android:layout_height="94px"
+                android:src="@drawable/track1" />
+
+            <ImageView
+                android:id="@+id/play"
+                android:layout_width="230px"
+                android:layout_height="94px"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:src="@drawable/play_beat" />
+
+            <ImageView
+                android:id="@+id/creation"
+                android:layout_width="230px"
+                android:layout_height="94px"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:src="@drawable/my_music" />
+
+            <ImageView
+                android:id="@+id/record"
+                android:layout_width="230px"
+                android:layout_height="94px"
+                android:src="@drawable/record_beat" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/songName"
+                android:layout_width="@dimen/_100sdp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_15sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:ellipsize="marquee"
+                android:fontFamily="@font/nexademo_light"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="Track 01"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp" />
+
+            <TextView
+                android:id="@+id/duration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_15sdp"
+                android:ellipsize="marquee"
+                android:fontFamily="@font/nexademo_light"
+                android:gravity="end"
+                android:singleLine="true"
+                android:text="00:00"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnLay"
+            android:layout_width="751px"
+            android:layout_height="161px"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:background="@drawable/square"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/A"
+                android:layout_width="371px"
+                android:layout_height="159px"
+                android:layout_centerVertical="true"
+                android:layout_toLeftOf="@+id/B"
+                android:src="@drawable/track_press_button" />
+
+            <ImageView
+                android:id="@+id/B"
+                android:layout_width="371px"
+                android:layout_height="159px"
+                android:layout_centerVertical="true"
+                android:src="@drawable/track_b" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:weightSum="3">
+
+            <ImageView
+                android:id="@+id/one"
+                android:layout_width="280px"
+                android:layout_height="280px"
+                android:layout_weight="1"
+                android:src="@drawable/c1" />
+
+            <ImageView
+                android:id="@+id/two"
+                android:layout_width="280px"
+                android:layout_height="280px"
+                android:layout_weight="1"
+                android:src="@drawable/c2" />
+
+            <ImageView
+                android:id="@+id/three"
+                android:layout_width="280px"
+                android:layout_height="280px"
+                android:layout_weight="1"
+                android:src="@drawable/c3" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginBottom="@dimen/_5sdp"
+            android:weightSum="3">
+
+            <ImageView
+                android:id="@+id/four"
+                android:layout_width="280px"
+                android:layout_height="280px"
+                android:layout_weight="1"
+                android:src="@drawable/c4" />
+
+            <ImageView
+                android:id="@+id/five"
+                android:layout_width="280px"
+                android:layout_height="280px"
+                android:layout_weight="1"
+                android:src="@drawable/c5" />
+
+            <ImageView
+                android:id="@+id/six"
+                android:layout_width="280px"
+                android:layout_height="280px"
+                android:layout_weight="1"
+                android:src="@drawable/c6" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:weightSum="3">
+
+            <ImageView
+                android:id="@+id/seven"
+                android:layout_width="280px"
+                android:layout_height="280px"
+                android:layout_weight="1"
+                android:src="@drawable/c7" />
+
+            <ImageView
+                android:id="@+id/eight"
+                android:layout_width="280px"
+                android:layout_height="280px"
+                android:layout_weight="1"
+                android:src="@drawable/c8" />
+
+            <ImageView
+                android:id="@+id/nine"
+                android:layout_width="280px"
+                android:layout_height="280px"
+                android:layout_weight="1"
+                android:src="@drawable/c9" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginBottom="@dimen/_5sdp"
+            android:weightSum="3">
+
+            <ImageView
+                android:id="@+id/ten"
+                android:layout_width="280px"
+                android:layout_height="280px"
+                android:layout_weight="1"
+                android:src="@drawable/c10" />
+
+            <ImageView
+                android:id="@+id/eleven"
+                android:layout_width="280px"
+                android:layout_height="280px"
+                android:layout_weight="1"
+                android:src="@drawable/c11" />
+
+            <ImageView
+                android:id="@+id/twelve"
+                android:layout_width="280px"
+                android:layout_height="280px"
+                android:layout_weight="1"
+                android:src="@drawable/c12" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true">
+
+        <RelativeLayout
+            android:id="@+id/bannerAd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true" />
+
+    </LinearLayout>
+
+</RelativeLayout>

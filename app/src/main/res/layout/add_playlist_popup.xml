@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="400px"
+    android:layout_height="100px"
+    android:background="@drawable/new_playlist_bg"
+    tools:ignore="MissingDefaultResource">
+
+    <TextView
+        android:id="@+id/add"
+        android:layout_width="match_parent"
+        android:layout_height="100px"
+        android:fontFamily="@font/nexademo_light"
+        android:gravity="center"
+        android:text="Add to Playlist"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_12sdp" />
+
+    <TextView
+        android:id="@+id/remove"
+        android:layout_width="match_parent"
+        android:layout_height="100px"
+        android:layout_below="@+id/add"
+        android:fontFamily="@font/nexademo_light"
+        android:gravity="center"
+        android:text="Remove from Playlist"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_12sdp" />
+</RelativeLayout>

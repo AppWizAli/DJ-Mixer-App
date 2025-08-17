@@ -1,0 +1,1966 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:vumeter="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg">
+
+    <RelativeLayout
+        android:id="@+id/topLay"
+        android:layout_width="match_parent"
+        android:layout_height="200px"
+        android:background="@drawable/mixer_top">
+
+        <ImageView
+            android:id="@+id/back"
+            android:layout_width="90px"
+            android:layout_height="90px"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/_15sdp"
+            android:src="@drawable/back_selector" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_toRightOf="@+id/back">
+
+            <ImageView
+                android:id="@+id/record"
+                android:layout_width="90px"
+                android:layout_height="90px"
+                android:layout_centerInParent="true"
+                android:src="@drawable/recorder" />
+
+            <SeekBar
+                android:id="@+id/seekbarA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:layout_toLeftOf="@+id/record"
+                android:maxHeight="@dimen/_4sdp"
+                android:progressDrawable="@drawable/seekbar_fill_unfill"
+                android:thumb="@drawable/thumb1"
+                android:thumbOffset="@dimen/_2sdp" />
+
+            <SeekBar
+                android:id="@+id/seekbarB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_15sdp"
+                android:layout_toRightOf="@+id/record"
+                android:maxHeight="@dimen/_4sdp"
+                android:progressDrawable="@drawable/seekbar_fill_unfill2"
+                android:thumb="@drawable/thumb1"
+                android:thumbOffset="@dimen/_5sdp" />
+        </RelativeLayout>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/middleLay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/bottomLay"
+        android:layout_below="@+id/topLay">
+
+        <LinearLayout
+            android:id="@+id/eqBtnLay"
+            android:layout_width="@dimen/_140sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_centerHorizontal="true"
+            android:gravity="center_vertical"
+            android:weightSum="4">
+
+            <ImageView
+                android:id="@+id/equlizer_btn"
+                android:layout_width="90px"
+                android:layout_height="90px"
+                android:layout_weight="1"
+                android:src="@drawable/ic_equilizer" />
+
+            <ImageView
+                android:id="@+id/cuse_btn"
+                android:layout_width="90px"
+                android:layout_height="90px"
+                android:layout_weight="1"
+                android:src="@drawable/ic_cues" />
+
+            <ImageView
+                android:id="@+id/repeat_btn"
+                android:layout_width="90px"
+                android:layout_height="90px"
+                android:layout_weight="1"
+                android:src="@drawable/ic_loop" />
+
+            <ImageView
+                android:id="@+id/other_btn"
+                android:layout_width="90px"
+                android:layout_height="90px"
+                android:layout_weight="1"
+                android:src="@drawable/ic_other_sound" />
+        </LinearLayout>
+
+        <RelativeLayout
+            android:id="@+id/defaultLay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="visible">
+
+            <LinearLayout
+                android:id="@+id/tempoA_Layout"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/_15sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:orientation="vertical">
+
+                <SeekBar
+                    android:id="@+id/tempoA"
+                    android:layout_width="@dimen/_200sdp"
+                    android:layout_height="@dimen/_180sdp"
+                    android:layout_gravity="center"
+                    android:progress="50"
+                    android:progressDrawable="@drawable/seekbar_fill_unfill"
+                    android:rotation="270"
+                    android:thumb="@drawable/thumb1" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/nexademo_light"
+                    android:gravity="center"
+                    android:text="Tempo"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_10sdp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/trackNameA"
+                android:layout_centerInParent="true"
+                android:layout_toLeftOf="@+id/tempoB_Layout"
+                android:layout_toRightOf="@+id/tempoA_Layout"
+                android:gravity="center"
+                android:weightSum="9">
+
+                <RelativeLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="4.2">
+
+                    <ImageView
+                        android:id="@+id/disk1"
+                        android:layout_width="462px"
+                        android:layout_height="462px"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/disk1" />
+
+                    <ImageView
+                        android:layout_width="242px"
+                        android:layout_height="242px"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/idisk1" />
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.5">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:weightSum="3">
+
+                        <com.funchal.djmashup.AudioViews.VuMeterView
+                            android:id="@+id/vumeterA"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            vumeter:vumeter_blockNumber="1"
+                            vumeter:vumeter_startOff="false" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0.7" />
+
+                        <com.funchal.djmashup.AudioViews.VuMeterView
+                            android:id="@+id/vumeterB"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            vumeter:vumeter_blockNumber="1"
+                            vumeter:vumeter_startOff="false" />
+                    </LinearLayout>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="4.2">
+
+                    <ImageView
+                        android:id="@+id/disk2"
+                        android:layout_width="462px"
+                        android:layout_height="462px"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/disk2" />
+
+                    <ImageView
+                        android:layout_width="242px"
+                        android:layout_height="242px"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/idisk2" />
+
+                </RelativeLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/tempoB_Layout"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="match_parent"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginRight="@dimen/_15sdp"
+                android:orientation="vertical">
+
+                <SeekBar
+                    android:id="@+id/tempoB"
+                    android:layout_width="@dimen/_200sdp"
+                    android:layout_height="@dimen/_180sdp"
+                    android:layout_gravity="center"
+                    android:progress="50"
+                    android:progressDrawable="@drawable/seekbar_fill_unfill2"
+                    android:rotation="270"
+                    android:thumb="@drawable/thumb1" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:fontFamily="@font/nexademo_light"
+                    android:gravity="center"
+                    android:text="Tempo"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_10sdp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/trackNameB"
+                android:layout_width="@dimen/_120sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginRight="@dimen/_20sdp"
+                android:layout_toLeftOf="@+id/tempoB_Layout"
+                android:ellipsize="marquee"
+                android:fontFamily="@font/nexademo_bold"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="Track_02"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_15sdp" />
+
+            <TextView
+                android:id="@+id/trackNameA"
+                android:layout_width="@dimen/_120sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginLeft="@dimen/_20sdp"
+                android:layout_toRightOf="@+id/tempoA_Layout"
+                android:ellipsize="marquee"
+                android:fontFamily="@font/nexademo_bold"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="Track_01"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_15sdp" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/otherSoundLay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/vocals"
+                android:layout_width="282px"
+                android:layout_height="116px"
+                android:layout_marginLeft="@dimen/_75sdp"
+                android:layout_marginTop="@dimen/_7sdp"
+                android:gravity="center"
+                android:src="@drawable/vocals" />
+
+            <ImageView
+                android:id="@+id/dubstep"
+                android:layout_width="282px"
+                android:layout_height="116px"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_7sdp"
+                android:layout_marginRight="@dimen/_75sdp"
+                android:gravity="center"
+                android:src="@drawable/dubstep" />
+
+            <RelativeLayout
+                android:id="@+id/soundLay"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/vocals">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:weightSum="7">
+
+                    <LinearLayout
+                        android:id="@+id/s1Lay"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="end|center_vertical"
+                        android:orientation="vertical"
+                        android:weightSum="3">
+
+                        <ImageView
+                            android:id="@+id/groov"
+                            android:layout_width="200px"
+                            android:layout_height="200px"
+                            android:layout_weight="1"
+                            android:src="@drawable/mic_groov" />
+
+                        <ImageView
+                            android:id="@+id/wassup"
+                            android:layout_width="200px"
+                            android:layout_height="200px"
+                            android:layout_weight="1"
+                            android:src="@drawable/mic_wassup" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/s2Lay"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:weightSum="3">
+
+                        <ImageView
+                            android:id="@+id/lets_go"
+                            android:layout_width="200px"
+                            android:layout_height="200px"
+                            android:layout_weight="1"
+                            android:src="@drawable/mic_lets_go" />
+
+                        <ImageView
+                            android:id="@+id/crowd"
+                            android:layout_width="200px"
+                            android:layout_height="200px"
+                            android:layout_weight="1"
+                            android:src="@drawable/mic_crowd" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/s3Lay"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_gravity=""
+                        android:layout_weight="1"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical"
+                        android:weightSum="3">
+
+                        <ImageView
+                            android:id="@+id/oh_yeah"
+                            android:layout_width="200px"
+                            android:layout_height="200px"
+                            android:layout_weight="1"
+                            android:src="@drawable/mic_oh_yeah" />
+
+                        <ImageView
+                            android:id="@+id/ah_yeah"
+                            android:layout_width="200px"
+                            android:layout_height="200px"
+                            android:layout_weight="1"
+                            android:src="@drawable/mic_ah_yeah" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1" />
+
+                    <LinearLayout
+                        android:id="@+id/s4Lay"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="end|center_vertical"
+                        android:orientation="vertical"
+                        android:weightSum="3">
+
+                        <ImageView
+                            android:id="@+id/vocal_wub"
+                            android:layout_width="200px"
+                            android:layout_height="200px"
+                            android:layout_weight="1"
+                            android:src="@drawable/mic_vocal_wub" />
+
+                        <ImageView
+                            android:id="@+id/dub_siren"
+                            android:layout_width="200px"
+                            android:layout_height="200px"
+                            android:layout_weight="1"
+                            android:src="@drawable/mic_dub_siren" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/s5Lay"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:weightSum="3">
+
+                        <ImageView
+                            android:id="@+id/dirty_wub"
+                            android:layout_width="200px"
+                            android:layout_height="200px"
+                            android:layout_weight="1"
+                            android:src="@drawable/mic_dirty_wub" />
+
+                        <ImageView
+                            android:id="@+id/filth_wobble"
+                            android:layout_width="200px"
+                            android:layout_height="200px"
+                            android:layout_weight="1"
+                            android:src="@drawable/mic_filth_wobble" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/s6Lay"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical"
+                        android:weightSum="3">
+
+                        <ImageView
+                            android:id="@+id/drop"
+                            android:layout_width="200px"
+                            android:layout_height="200px"
+                            android:layout_weight="1"
+                            android:src="@drawable/mic_drop" />
+
+                        <ImageView
+                            android:id="@+id/wobble"
+                            android:layout_width="200px"
+                            android:layout_height="200px"
+                            android:layout_weight="1"
+                            android:src="@drawable/mic_wobble" />
+                    </LinearLayout>
+                </LinearLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/eqlizerLay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/trackNameA1"
+                android:layout_width="@dimen/_120sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginLeft="@dimen/_15sdp"
+                android:layout_toRightOf="@+id/volA_Layout"
+                android:ellipsize="marquee"
+                android:fontFamily="@font/nexademo_bold"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="Track_01"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_15sdp" />
+
+            <TextView
+                android:id="@+id/trackNameB1"
+                android:layout_width="@dimen/_120sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginRight="@dimen/_15sdp"
+                android:layout_toLeftOf="@+id/volB_Layout"
+                android:ellipsize="marquee"
+                android:fontFamily="@font/nexademo_bold"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="Track_02"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_15sdp" />
+
+            <LinearLayout
+                android:id="@+id/volA_Layout"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:orientation="vertical">
+
+                <SeekBar
+                    android:id="@+id/volumeA"
+                    android:layout_width="@dimen/_200sdp"
+                    android:layout_height="@dimen/_180sdp"
+                    android:layout_gravity="center"
+                    android:progress="50"
+                    android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                    android:rotation="270"
+                    android:thumb="@drawable/thumb1" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/nexademo_light"
+                    android:gravity="center"
+                    android:text="Vol"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_10sdp" />
+            </LinearLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/trackNameA1"
+                android:layout_toLeftOf="@+id/volB_Layout"
+                android:layout_toRightOf="@+id/volA_Layout">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:weightSum="11">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <SeekBar
+                            android:id="@+id/SeekbarEqA1"
+                            android:layout_width="@dimen/_150sdp"
+                            android:layout_height="@dimen/_150sdp"
+                            android:layout_gravity="center"
+                            android:max="3000"
+                            android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                            android:rotation="270"
+                            android:thumb="@drawable/thumb1" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/nexademo_light"
+                            android:gravity="center"
+                            android:text="1K"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_10sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <SeekBar
+                            android:id="@+id/SeekbarEqA2"
+                            android:layout_width="@dimen/_150sdp"
+                            android:layout_height="@dimen/_150sdp"
+                            android:layout_gravity="center"
+                            android:max="3000"
+                            android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                            android:rotation="270"
+                            android:thumb="@drawable/thumb1" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/nexademo_light"
+                            android:gravity="center"
+                            android:text="2K"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_10sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <SeekBar
+                            android:id="@+id/SeekbarEqA3"
+                            android:layout_width="@dimen/_150sdp"
+                            android:layout_height="@dimen/_150sdp"
+                            android:layout_gravity="center"
+                            android:max="3000"
+                            android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                            android:rotation="270"
+                            android:thumb="@drawable/thumb1" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/nexademo_light"
+                            android:gravity="center"
+                            android:text="4K"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_10sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <SeekBar
+                            android:id="@+id/SeekbarEqA4"
+                            android:layout_width="@dimen/_150sdp"
+                            android:layout_height="@dimen/_150sdp"
+                            android:layout_gravity="center"
+                            android:max="3000"
+                            android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                            android:rotation="270"
+                            android:thumb="@drawable/thumb1" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/nexademo_light"
+                            android:gravity="center"
+                            android:text="8K"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_10sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <SeekBar
+                            android:id="@+id/SeekbarEqA5"
+                            android:layout_width="@dimen/_150sdp"
+                            android:layout_height="@dimen/_150sdp"
+                            android:layout_gravity="center"
+                            android:max="3000"
+                            android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                            android:rotation="270"
+                            android:thumb="@drawable/thumb1" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/nexademo_light"
+                            android:gravity="center"
+                            android:text="16K"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_10sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.5" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <SeekBar
+                            android:id="@+id/SeekbarEqB1"
+                            android:layout_width="@dimen/_150sdp"
+                            android:layout_height="@dimen/_150sdp"
+                            android:layout_gravity="center"
+                            android:max="3000"
+                            android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                            android:rotation="270"
+                            android:thumb="@drawable/thumb1" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/nexademo_light"
+                            android:gravity="center"
+                            android:text="1K"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_10sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <SeekBar
+                            android:id="@+id/SeekbarEqB2"
+                            android:layout_width="@dimen/_150sdp"
+                            android:layout_height="@dimen/_150sdp"
+                            android:layout_gravity="center"
+                            android:max="3000"
+                            android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                            android:rotation="270"
+                            android:thumb="@drawable/thumb1" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/nexademo_light"
+                            android:gravity="center"
+                            android:text="2K"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_10sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <SeekBar
+                            android:id="@+id/SeekbarEqB3"
+                            android:layout_width="@dimen/_150sdp"
+                            android:layout_height="@dimen/_150sdp"
+                            android:layout_gravity="center"
+                            android:max="3000"
+                            android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                            android:rotation="270"
+                            android:thumb="@drawable/thumb1" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/nexademo_light"
+                            android:gravity="center"
+                            android:text="4K"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_10sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <SeekBar
+                            android:id="@+id/SeekbarEqB4"
+                            android:layout_width="@dimen/_150sdp"
+                            android:layout_height="@dimen/_150sdp"
+                            android:layout_gravity="center"
+                            android:max="3000"
+                            android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                            android:rotation="270"
+                            android:thumb="@drawable/thumb1" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/nexademo_light"
+                            android:gravity="center"
+                            android:text="8K"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_10sdp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <SeekBar
+                            android:id="@+id/SeekbarEqB5"
+                            android:layout_width="@dimen/_150sdp"
+                            android:layout_height="@dimen/_150sdp"
+                            android:layout_gravity="center"
+                            android:max="3000"
+                            android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                            android:rotation="270"
+                            android:thumb="@drawable/thumb1" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/nexademo_light"
+                            android:gravity="center"
+                            android:text="16K"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_10sdp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/volB_Layout"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="match_parent"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginRight="@dimen/_10sdp"
+                android:orientation="vertical">
+
+                <SeekBar
+                    android:id="@+id/volumeB"
+                    android:layout_width="@dimen/_200sdp"
+                    android:layout_height="@dimen/_180sdp"
+                    android:layout_gravity="center"
+                    android:progress="50"
+                    android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                    android:rotation="270"
+                    android:thumb="@drawable/thumb1" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/nexademo_light"
+                    android:gravity="center"
+                    android:text="Vol"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_10sdp" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/cuseLay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/trackNameA2"
+                android:layout_width="@dimen/_120sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginLeft="@dimen/_50sdp"
+                android:ellipsize="marquee"
+                android:fontFamily="@font/nexademo_bold"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="Track_01"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_15sdp" />
+
+            <TextView
+                android:id="@+id/trackNameB2"
+                android:layout_width="@dimen/_120sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_alignParentEnd="true"
+                android:layout_marginRight="@dimen/_50sdp"
+                android:ellipsize="marquee"
+                android:fontFamily="@font/nexademo_bold"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="Track_02"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_15sdp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/trackNameA2"
+                android:weightSum="5">
+
+                <RelativeLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="2.2">
+
+                    <ImageView
+                        android:id="@+id/clearA"
+                        android:layout_width="282px"
+                        android:layout_height="116px"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/clear" />
+
+                    <LinearLayout
+                        android:id="@+id/btn1ALay"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_30sdp"
+                        android:layout_below="@+id/clearA"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:gravity="center"
+                        android:weightSum="4.4">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/A1"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="1"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeA1"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/A2"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="2"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeA2"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/A3"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="3"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeA3"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/A4"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="4"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeA4"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btn2ALay"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_below="@+id/btn1ALay"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:gravity="center"
+                        android:weightSum="4.4">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/A5"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="5"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeA5"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/A6"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="6"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeA6"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/A7"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="7"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeA7"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/A8"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="8"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeA8"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                </RelativeLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.6" />
+
+                <RelativeLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="2.2">
+
+                    <ImageView
+                        android:id="@+id/clearB"
+                        android:layout_width="282px"
+                        android:layout_height="116px"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/clear" />
+
+                    <LinearLayout
+                        android:id="@+id/btn1BLay"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_30sdp"
+                        android:layout_below="@+id/clearB"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:gravity="center"
+                        android:weightSum="4.4">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/B1"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="1"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeB1"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/B2"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="2"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeB2"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/B3"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="3"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeB3"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/B4"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="4"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeB4"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btn2BLay"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_below="@+id/btn1BLay"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:gravity="center"
+                        android:weightSum="4.4">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/B5"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="5"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeB5"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/B6"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="6"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeB6"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/B7"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="7"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeB7"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/B8"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_centerInParent="true"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="8"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_11sdp" />
+
+                            <ImageView
+                                android:id="@+id/closeB8"
+                                android:layout_width="91px"
+                                android:layout_height="91px"
+                                android:layout_centerInParent="true"
+                                android:src="@drawable/close"
+                                android:visibility="gone" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                </RelativeLayout>
+            </LinearLayout>
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/loopLay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/trackNameA3"
+                android:layout_width="@dimen/_120sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginLeft="@dimen/_50sdp"
+                android:ellipsize="marquee"
+                android:fontFamily="@font/nexademo_bold"
+                android:gravity="end|center_vertical"
+                android:singleLine="true"
+                android:text="Track_01"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_15sdp" />
+
+            <TextView
+                android:id="@+id/trackNameB3"
+                android:layout_width="@dimen/_120sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_alignParentEnd="true"
+                android:layout_marginRight="@dimen/_50sdp"
+                android:ellipsize="marquee"
+                android:fontFamily="@font/nexademo_bold"
+                android:gravity="center_vertical"
+                android:singleLine="true"
+                android:text="Track_02"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_15sdp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/trackNameB3"
+                android:weightSum="5">
+
+                <RelativeLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="2.2">
+
+                    <RelativeLayout
+                        android:id="@+id/nextBtnLayA"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:id="@+id/previousA"
+                            android:layout_width="116px"
+                            android:layout_height="116px"
+                            android:layout_centerVertical="true"
+                            android:layout_marginRight="@dimen/_5sdp"
+                            android:layout_toLeftOf="@+id/countLayA"
+                            android:src="@drawable/previous_selector" />
+
+                        <ImageView
+                            android:id="@+id/nextA"
+                            android:layout_width="116px"
+                            android:layout_height="116px"
+                            android:layout_centerVertical="true"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_toRightOf="@+id/countLayA"
+                            android:src="@drawable/next_selector" />
+
+                        <RelativeLayout
+                            android:id="@+id/countLayA"
+                            android:layout_width="266px"
+                            android:layout_height="116px"
+                            android:layout_centerInParent="true"
+                            android:background="@drawable/repeat_box"
+                            android:gravity="center_vertical"
+                            android:paddingLeft="@dimen/_10sdp"
+                            android:paddingRight="@dimen/_15sdp">
+
+                            <ImageView
+                                android:id="@+id/repeatimgA"
+                                android:layout_width="73px"
+                                android:layout_height="73px"
+                                android:scaleType="fitXY"
+                                android:src="@drawable/repeat" />
+
+                            <TextView
+                                android:id="@+id/loopCountA"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:text="8"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_15sdp" />
+                        </RelativeLayout>
+                    </RelativeLayout>
+
+                    <LinearLayout
+                        android:id="@+id/loopbtnlayA"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_30sdp"
+                        android:layout_below="@+id/nextBtnLayA"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:gravity="end"
+                        android:weightSum="4.4">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop8A"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="8"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop4A"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="4"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop2A"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="2"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop1A"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="1"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_below="@+id/loopbtnlayA"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:gravity="end"
+                        android:weightSum="4.4">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop_1_2A"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="1/2"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop1_4A"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="1/4"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loopIN_A"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="IN"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop_Out_A"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="OUT"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                </RelativeLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.6" />
+
+                <RelativeLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="2.2">
+
+                    <RelativeLayout
+                        android:id="@+id/nextBtnLayB"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:id="@+id/previousB"
+                            android:layout_width="116px"
+                            android:layout_height="116px"
+                            android:layout_centerVertical="true"
+                            android:layout_marginRight="@dimen/_5sdp"
+                            android:layout_toLeftOf="@+id/countLayB"
+                            android:src="@drawable/previous_selector" />
+
+                        <RelativeLayout
+                            android:id="@+id/countLayB"
+                            android:layout_width="266px"
+                            android:layout_height="116px"
+                            android:layout_centerInParent="true"
+                            android:background="@drawable/repeat_box"
+                            android:gravity="center_vertical"
+                            android:paddingLeft="@dimen/_10sdp"
+                            android:paddingRight="@dimen/_15sdp">
+
+                            <ImageView
+                                android:id="@+id/repeatimgB"
+                                android:layout_width="73px"
+                                android:layout_height="73px"
+                                android:scaleType="fitXY"
+                                android:src="@drawable/repeat" />
+
+                            <TextView
+                                android:id="@+id/loopCountB"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:text="8"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_15sdp" />
+                        </RelativeLayout>
+
+                        <ImageView
+                            android:id="@+id/nextB"
+                            android:layout_width="116px"
+                            android:layout_height="116px"
+                            android:layout_centerVertical="true"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_toRightOf="@+id/countLayB"
+                            android:src="@drawable/next_selector" />
+                    </RelativeLayout>
+
+                    <LinearLayout
+                        android:id="@+id/loopbtnlayB"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_30sdp"
+                        android:layout_below="@+id/nextBtnLayB"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:gravity="end"
+                        android:weightSum="4.4">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop8B"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="8"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop4B"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="4"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop2B"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="2"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop1B"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="1"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_below="@+id/loopbtnlayB"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:gravity="end"
+                        android:weightSum="4.4">
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop_1_2B"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="1/2"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop1_4B"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="1/4"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loopIN_B"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="IN"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/loop_Out_B"
+                                android:layout_width="130px"
+                                android:layout_height="100px"
+                                android:layout_weight="1"
+                                android:background="@drawable/btn_bg"
+                                android:gravity="center"
+                                android:text="OUT"
+                                android:textColor="@color/blue"
+                                android:textSize="@dimen/_12sdp" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                </RelativeLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/bottomLay"
+        android:layout_width="match_parent"
+        android:layout_height="200px"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/mixer_top"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:id="@+id/btnA"
+            android:layout_width="@dimen/_130sdp"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <ImageView
+                android:id="@+id/musicA"
+                android:layout_width="90px"
+                android:layout_height="90px"
+                android:layout_weight="1"
+                android:src="@drawable/music1_selector" />
+
+            <ImageView
+                android:id="@+id/playA"
+                android:layout_width="90px"
+                android:layout_height="90px"
+                android:layout_weight="1"
+                android:src="@drawable/play" />
+
+            <ImageView
+                android:id="@+id/resetA"
+                android:layout_width="90px"
+                android:layout_height="90px"
+                android:layout_weight="1"
+                android:src="@drawable/reset_selector" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnB"
+            android:layout_width="@dimen/_130sdp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <ImageView
+                android:id="@+id/resetB"
+                android:layout_width="90px"
+                android:layout_height="90px"
+                android:layout_weight="1"
+                android:src="@drawable/reset1_selector" />
+
+            <ImageView
+                android:id="@+id/playB"
+                android:layout_width="90px"
+                android:layout_height="90px"
+                android:layout_weight="1"
+                android:src="@drawable/play1" />
+
+            <ImageView
+                android:id="@+id/musicB"
+                android:layout_width="90px"
+                android:layout_height="90px"
+                android:layout_weight="1"
+                android:src="@drawable/music2_selector" />
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/_15sdp"
+            android:layout_marginRight="@dimen/_15sdp"
+            android:layout_toLeftOf="@+id/btnB"
+            android:layout_toRightOf="@+id/btnA">
+
+            <SeekBar
+                android:id="@+id/btmSeekbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:layout_marginRight="@dimen/_10sdp"
+                android:layout_toLeftOf="@+id/B"
+                android:layout_toRightOf="@+id/A"
+                android:max="100"
+                android:progress="50"
+                android:progressDrawable="@drawable/seekbar_fill_unfill3"
+                android:thumb="@drawable/thumb1" />
+
+            <TextView
+                android:id="@+id/A"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:fontFamily="@font/nexademo_bold"
+                android:gravity="center"
+                android:text="A"
+                android:textColor="@color/blue"
+                android:textSize="@dimen/_20sdp" />
+
+            <TextView
+                android:id="@+id/B"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_alignParentEnd="true"
+                android:fontFamily="@font/nexademo_bold"
+                android:gravity="center"
+                android:text="B"
+                android:textColor="@color/blue"
+                android:textSize="@dimen/_20sdp" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash_bg">
+
+    <ImageView
+        android:id="@+id/splashLogo"
+        android:layout_width="608px"
+        android:layout_height="608px"
+        android:layout_above="@+id/splashText"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/logo" />
+
+    <ImageView
+        android:id="@+id/splashText"
+        android:layout_width="724px"
+        android:layout_height="133px"
+        android:layout_centerInParent="true"
+        android:layout_centerVertical="true"
+        android:src="@drawable/splash_text" />
+
+    <ImageView
+        android:id="@+id/splashGif"
+        android:layout_width="150px"
+        android:layout_height="150px"
+        android:layout_below="@+id/splashText"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/splash_gif" />
+</RelativeLayout>

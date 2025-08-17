@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg">
+
+    <RelativeLayout
+        android:id="@+id/rateLay"
+        android:layout_width="match_parent"
+        android:layout_height="530px"
+        android:background="@color/white">
+
+        <TextView
+            android:id="@+id/rateText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:fontFamily="@font/nexademo_bold"
+            android:text="Rate Us !"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_20sdp" />
+
+        <TextView
+            android:id="@+id/text2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/rateText"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:fontFamily="@font/nexademo_bold"
+            android:text="Tap a star to rate it on the play store"
+            android:textColor="@color/notSelect"
+            android:textSize="@dimen/_12sdp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/text2"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/one"
+                android:layout_width="76px"
+                android:layout_height="72px"
+                android:src="@drawable/star" />
+
+            <ImageView
+                android:id="@+id/two"
+                android:layout_width="76px"
+                android:layout_height="72px"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:layout_marginRight="@dimen/_10sdp"
+                android:src="@drawable/star" />
+
+            <ImageView
+                android:id="@+id/three"
+                android:layout_width="76px"
+                android:layout_height="72px"
+                android:src="@drawable/star" />
+
+            <ImageView
+                android:id="@+id/four"
+                android:layout_width="76px"
+                android:layout_height="72px"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:layout_marginRight="@dimen/_10sdp"
+                android:src="@drawable/star" />
+
+            <ImageView
+                android:id="@+id/five"
+                android:layout_width="76px"
+                android:layout_height="72px"
+                android:src="@drawable/star" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="@dimen/_15sdp"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/submit"
+                android:layout_width="331px"
+                android:layout_height="118px"
+                android:src="@drawable/submit_selector" />
+
+            <ImageView
+                android:id="@+id/later"
+                android:layout_width="331px"
+                android:layout_height="118px"
+                android:layout_marginLeft="@dimen/_20sdp"
+                android:src="@drawable/leter_selector" />
+        </LinearLayout>
+    </RelativeLayout>
+
+    <ImageView
+        android:id="@+id/exit"
+        android:layout_width="673px"
+        android:layout_height="123px"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/_40sdp"
+        android:src="@drawable/exit_selector" />
+</RelativeLayout>

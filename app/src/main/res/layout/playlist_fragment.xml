@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/playlistrclv"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/_10sdp" />
+
+    <ImageView
+        android:id="@+id/nomusic"
+        android:layout_width="644px"
+        android:layout_height="693px"
+        android:layout_centerInParent="true"
+        android:src="@drawable/no_music"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/add"
+        android:layout_width="151px"
+        android:layout_height="151px"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="@dimen/_18sdp"
+        android:src="@drawable/add" />
+</RelativeLayout>
