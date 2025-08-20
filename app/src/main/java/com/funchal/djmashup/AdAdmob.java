@@ -26,16 +26,16 @@ import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback;
 
 public class AdAdmob {
 
-    public static String BannerAdID = "ca-app-pub-3940256099942544/6300978111";
+ /*   public static String BannerAdID = "ca-app-pub-3940256099942544/6300978111";
     public static String FullscreenAdID = "ca-app-pub-3940256099942544/1033173712";
     public static String NativeAdID = "ca-app-pub-3940256099942544/2247696110";
-    public static String OpenAdID = "ca-app-pub-3940256099942544/9257395921";
+    public static String OpenAdID = "ca-app-pub-3940256099942544/9257395921";*/
 
 
-/*    public static String BannerAdID = "ca-app-pub-7658148157715085/5381667032";
-    public static String FullscreenAdID = "ca-app-pub-7658148157715085/6750110091";
-    public static String NativeAdID = "ca-app-pub-7658148157715085/4669640925";
-    public static String OpenAdID = "ca-app-pub-7658148157715085/1516863970";*/
+    public static String BannerAdID = "ca-app-pub-7658148157715085/2354995085";
+    public static String FullscreenAdID = "ca-app-pub-7658148157715085/1449107524";
+    public static String NativeAdID = "ca-app-pub-7658148157715085/8766127248";
+    public static String OpenAdID = "ca-app-pub-7658148157715085/4826882230";
 
     ProgressDialog ProgressDialog;
 
